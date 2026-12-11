@@ -56,7 +56,7 @@ import React, { memo, useCallback } from "react";
 
 function SectionAuditor({ formData, setField, attachments, handleFile, inputClass }) {
 
-  // 🔥 Memoized file handler — prevents re-renders
+  //  Memoized file handler — prevents re-renders
   const onFile = useCallback(
     (e) => handleFile(e.target.name, e.target.files?.[0] || null),
     [handleFile]
@@ -152,7 +152,7 @@ function SectionAuditor({ formData, setField, attachments, handleFile, inputClas
   );
 }
 
-// 🔥 Small optimized attachment component
+//  Small optimized attachment component
 const AttachmentBox = memo(function AttachmentBox({ label, name, accept, file, onFile }) {
   return (
     <div className="bg-white rounded-lg p-4 border border-gray-200">
@@ -175,5 +175,5 @@ const AttachmentBox = memo(function AttachmentBox({ label, name, accept, file, o
   );
 });
 
-// ⚡ Memoize Entire Section
+//  Memoize Entire Section
 export default memo(SectionAuditor);
